@@ -55,20 +55,19 @@ Entender qué variables climáticas afecta, y en qué medida, de manera directa 
 ANÁLISIS Y VISUALIZACIÓN DE LA CALIDAD DEL AIRE/
 │
 ├── data/                       # Archivos de datos
-│   └── .csv
+│   └── archivo.csv
 │
 ├── graphs/                     # Gráficos generados automáticamente
-│   ├── .png
+│   └── grafico.png
 │
 ├── src/                        # Código fuente de los módulos
-│   ├── .py
+│   └── modulo.py
 │
 ├── main.ipynb                  # Notebook principal del proyecto
 ├── requirements.txt            # Dependencias del entorno
-├── .gitignore
-└── README.md
-
-
+├── .gitignore                  # Archivos excluidos de Git
+└── README.md                   # Documentación del proyecto
+ 
 ---
 
 ## ✅ Herramientas Implementadas
