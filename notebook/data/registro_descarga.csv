@@ -1,2 +1,2 @@
 localidad,archivo,url,fecha_descarga
-Machachi,nasa_power_machachi_horario_2024_2025.csv,https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CRH2M%2CWS2M%2CALLSKY_SFC_SW_DWN%2CALLSKY_SFC_UV_INDEX%2CPRECTOTCORR&community=RE&longitude=-78.57&latitude=-0.51&start=20240101&end=20251231&format=CSV&time-standard=LST,2026-12-01
+Machachi,nasa_power_machachi_horario_2024_2025.csv,https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=T2M%2CRH2M%2CWS2M%2CALLSKY_SFC_SW_DWN%2CALLSKY_SFC_UV_INDEX%2CPRECTOTCORR&community=RE&longitude=-78.57&latitude=-0.51&start=20240101&end=20251231&format=CSV&time-standard=LST,2026-12-03
