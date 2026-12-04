@@ -51,22 +51,24 @@ Entender qué variables climáticas afecta, y en qué medida, de manera directa 
 
 ---
 
-## 📂 Estructura del Código (sugerida)
-ANÁLISIS Y VISUALIZACIÓN DE LA CALIDAD DEL AIRE/
-│
-├── data/                       # Archivos de datos
-│   └── archivo.csv
-│
-├── graphs/                     # Gráficos generados automáticamente
-│   └── grafico.png
-│
-├── src/                        # Código fuente de los módulos
-│   └── modulo.py
-│
-├── main.ipynb                  # Notebook principal del proyecto
-├── requirements.txt            # Dependencias del entorno
-├── .gitignore                  # Archivos excluidos de Git
-└── README.md                   # Documentación del proyecto
+## 📁 Estructura del Proyecto
+
+```text
+├── notebook/
+│   ├── data/
+│   │   ├── machachi_estres_termico_horario_limpio_2024_2025.csv
+│   │   ├── nasa_power_machachi_horario_2024_2025.csv
+│   │   └── registro_descarga.csv
+│   ├── graphs/
+│   │   ├── 01_THI_horario_meses_criticos.png
+│   │   ├── 03_estres_mensual.png
+│   │   ├── 03_Horas_estres_mensuales.png
+│   │   ├── 04_estres_horario.png
+│   │   ├── 04_Factores_ambientales_horarios.png
+│   │   └── thi_promedio_horario_minimalista.png
+│   └── Proyecto.ipynb
+├── .gitignore
+└── README.md
  
 ---
 
